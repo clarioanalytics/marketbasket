@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-08-19T06:15:00Z",
+  "_captured_run_id": "r_561b159c06a34661b44ae828493fe02a",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote baskets (30 rows, 2 columns).",
+    "Count of distinct CUSTOMER_ID: 10",
+    "Count of distinct PRODUCT_ID: 6",
+    ">>> Working on analysis unit #6 (106)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "INDEX CREATE on BASKETS_REDUCED (AVRO format). Convert to Parquet format for index support. Syntax accepted but no index created.",
+      "INDEX CREATE on BASKETS_REDUCED (AVRO format). Convert to Parquet format for index support. Syntax accepted but no index created."
+    ]
+  }
+}
