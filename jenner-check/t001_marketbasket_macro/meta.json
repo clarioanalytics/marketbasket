@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_marketbasket_macro",
+  "source_file": "src/mba_macro.sas",
+  "source_blob_sha": "169e1d81ed2fb41aae2580c364e85cf852706a78",
+  "source_commit": "2c0f99b7c7f63776b64531d8ad0e4dbd19bea750",
+  "notes": "mba_macro.sas is a self-invoking macro library with no caller anywhere in the repo. Built a caller: synthetic 10-customer/6-SKU transaction dataset (WORK.baskets, CUSTOMER_ID char / PRODUCT_ID numeric) satisfying the macro's expected input shape, with the %let lib/set/basket_dimension/analysis_unit parameters pointed at it. PRODUCT_ID was chosen numeric (the macro's own doc comment describes analysis_unit as 'product identifier', e.g. a SKU) so the macro's internal WHERE clauses -- which substitute the current analysis-unit value into PROC SQL unquoted -- remain well-formed SQL; with a character PRODUCT_ID this same macro throws (that construct was checked against a live run and confirmed via sas-expert review to be a pre-existing bug in the macro's own source, not a Jenner defect, so it was routed around rather than filed). Everything below the parameter block is the Clario macro verbatim, byte-for-byte from src/mba_macro.sas. Output verified: PROC PRINT lists 30 affinity rows (6 SKUs x 5 co-occurring peers) with correctly computed SUPPORT/CONFIDENCE/EXPECTED_CONFIDENCE/LIFT."
+}

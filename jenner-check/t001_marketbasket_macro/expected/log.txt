@@ -1,0 +1,89 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA baskets
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote baskets (30 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table WORK.analysis_unit created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table WORK.basket_dimension created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table WORK.baskets_reduced created.
+NOTE: PROC SQL statement used.
+NOTE: PROC DATASETS library=WORK
+
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             AVRO
+       Physical Name      /tmp/work/r_561b159c06a34661b44ae828493fe02a/work/cb0713e8-8e08-4b94-9200-86c94911280c
+
+       #    Name                             Member Type
+       ----------------------------------------------------
+       1    ANALYSIS_UNIT                    DATA
+       2    BASKETS                          DATA
+       3    BASKETS_REDUCED                  DATA
+       4    BASKET_DIMENSION                 DATA
+
+WARNING: INDEX CREATE on BASKETS_REDUCED (AVRO format). Convert to Parquet format for index support. Syntax accepted but no index created.
+WARNING: INDEX CREATE on BASKETS_REDUCED (AVRO format). Convert to Parquet format for index support. Syntax accepted but no index created.
+
+Count of distinct CUSTOMER_ID: 10
+
+
+Count of distinct PRODUCT_ID: 6
+
+NOTE: DATA _null_
+
+
+NOTE: Read 6 rows from WORK.analysis_unit.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+
+>>> Working on analysis unit #1 (101)
+NOTE: PROC SQL 
+
+NOTE: Table WORK.basket_donors created.
+NOTE: PROC SQL statement used.
+
+>>> Working on analysis unit #2 (102)
+NOTE: PROC SQL 
+
+NOTE: Table WORK.basket_donors created.
+NOTE: PROC SQL statement used.
+
+>>> Working on analysis unit #3 (103)
+NOTE: PROC SQL 
+
+NOTE: Table WORK.basket_donors created.
+NOTE: PROC SQL statement used.
+
+>>> Working on analysis unit #4 (104)
+NOTE: PROC SQL 
+
+NOTE: Table WORK.basket_donors created.
+NOTE: PROC SQL statement used.
+
+>>> Working on analysis unit #5 (105)
+NOTE: PROC SQL 
+
+NOTE: Table WORK.basket_donors created.
+NOTE: PROC SQL statement used.
+
+>>> Working on analysis unit #6 (106)
+NOTE: PROC SQL 
+
+NOTE: Table WORK.basket_donors created.
+NOTE: PROC SQL statement used.
